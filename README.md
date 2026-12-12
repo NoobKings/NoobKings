@@ -1,5 +1,5 @@
 #👋 About Me:
-Freelance Software Developer | Web, Mobile App & Automation Tools
+
 ⚡ Full-stack Web Systems, Cross-platform Mobile Apps, Real-time Game/TCP Servers & Python Automation Bots
 
 ⚡ **Thế mạnh & Sản phẩm:**  
