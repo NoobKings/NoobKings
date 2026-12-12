@@ -1,4 +1,4 @@
-👋 **Về tôi:**  
+##👋 **Về tôi:**  
 Lập trình viên Tự do | Full-stack Web, Mobile App & Tool Tự động hóa
 
 ⚡ **Thế mạnh & Sản phẩm:**  
