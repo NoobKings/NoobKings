@@ -43,6 +43,15 @@ Custom web/app development, workflow automation tools, and practical software so
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark)
-![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NoobKings&show_icons=true&theme=dark)  
+![GitHub Streak](https://streak-stats.demolab.com/?user=NoobKings&theme=dark)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NoobKing&layout=compact&theme=dark)  
+
+## 🏆 Top Contributed Repo
+
+*🚧 Currently updating — highlighting top open-source & game server repositories soon.*
+
+## 💰 You can help me by Donating  
+If you find my projects or tools helpful, feel free to support my work via PayPal:  
+
+[![PayPal](https://img.shields.io/badge/PayPal-0070E0?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/YOUR_PAYPAL_LINK)
