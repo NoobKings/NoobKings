@@ -1,4 +1,4 @@
-# 👋 About Me
+# 👋 About Me:
 
 > **Grit leads the way, engineering turns ideas into products** — *What I don’t know, I learn; what doesn’t exist, I build.*
 
