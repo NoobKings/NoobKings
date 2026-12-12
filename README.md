@@ -1,8 +1,7 @@
 # 👋 About Me:
+> **Grit leads the way, engineering turns ideas into products** — *What I don’t know, I learn; what doesn’t exist, I build.*
 
-⚡ Full-stack Web Systems, Cross-platform Mobile Apps, Real-time Game/TCP Servers & Python Automation Bots
-
-⚡ **Thế mạnh & Sản phẩm:**  
+⚡ **What I build:**
 Full-stack Web Systems, Cross-platform Mobile Apps, Real-time Game/TCP Servers & Python Automation Bots
 
 🤝 **Tôi đang tìm kiếm:**  
